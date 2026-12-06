@@ -1,8 +1,8 @@
 {
   "site": {
-    "title": "Meu hub de links",
-    "headline": "Tudo que eu uso, <em>num só lugar.</em>",
-    "description": "Meus atalhos do dia a dia: o que abro para trabalhar, aprender, explorar inteligência artificial e relaxar.",
+    "title": "Hub de links | Ivan Rosa",
+    "headline": "Tudo o que eu mais<br />uso, <em>num só lugar.</em>",
+    "description": "Meus atalhos do dia a dia: o que mais abro para trabalhar, aprender,\nexplorar IA e relaxar.",
     "footer": "Feito para manter o meu aprendizado em movimento. v2.0.0."
   },
   "navigation": [
@@ -166,7 +166,7 @@
     {
       "id": "fluency",
       "name": "Fluency Academy",
-      "description": "Onde aprendo e pratico idiomas",
+      "description": "Onde aprendo e pratico Inglês e outros idiomas",
       "category": "Idiomas & Carreira",
       "url": "https://academy.fluency.io/",
       "icon": "favicon:academy.fluency.io",

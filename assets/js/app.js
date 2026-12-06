@@ -244,11 +244,21 @@
       }
     });
   }
+  // Mantém o skeleton até a página terminar de carregar (load + fontes), com limite de segurança
+  function pageReady() {
+    const loaded = new Promise((resolve) => {
+      if (document.readyState === "complete") resolve();
+      else window.addEventListener("load", resolve, { once: true });
+    }).then(() => (document.fonts ? document.fonts.ready : null));
+    const timeout = new Promise((resolve) => window.setTimeout(resolve, 8000));
+    return Promise.race([loaded, timeout]);
+  }
   async function init() {
     try {
       const response = await fetch("./data/data.json");
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       state.data = await response.json();
+      await pageReady();
       document.title = state.data.site.title;
       $("#heroTitle").innerHTML = state.data.site.headline;
       $("#heroDescription").textContent = state.data.site.description;
@@ -271,5 +281,18 @@
         '<section class="empty-state">Não foi possível carregar os dados do hub. Verifique se o arquivo <code>data.json</code> está na pasta <code>./data</code> e abra o projeto por um servidor local ou GitHub Pages.</section>';
     }
   }
+  function initTopbarScroll() {
+    const topbar = $(".topbar");
+    const toTop = $(".back-to-top");
+    const sync = () => {
+      const showAfter = Math.min(window.innerHeight * 0.5, 400);
+      topbar.classList.toggle("is-scrolled", window.scrollY > 8);
+      toTop.classList.toggle("is-visible", window.scrollY > showAfter);
+    };
+    window.addEventListener("scroll", sync, { passive: true });
+    window.addEventListener("resize", sync);
+    sync();
+  }
+  initTopbarScroll();
   init();
 })();
