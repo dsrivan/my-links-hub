@@ -1,4 +1,4 @@
-# Meu hub de links — versão 3.3
+# Meu hub de links — versão 2.0.0
 
 Dashboard pessoal responsivo com tema claro/escuro, busca global, filtros de cursos e dados centralizados.
 
