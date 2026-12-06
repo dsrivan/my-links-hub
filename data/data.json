@@ -1,0 +1,334 @@
+{
+  "site": {
+    "title": "Meu hub de links",
+    "headline": "Tudo que eu uso, <em>num só lugar.</em>",
+    "description": "Meus atalhos do dia a dia: o que abro para trabalhar, aprender, explorar inteligência artificial e relaxar.",
+    "footer": "Feito para manter o meu aprendizado em movimento. v2.0.0."
+  },
+  "navigation": [
+    {
+      "label": "Fixados",
+      "target": "fixados"
+    },
+    {
+      "label": "Cursos",
+      "target": "cursos"
+    },
+    {
+      "label": "GenAI",
+      "target": "genai"
+    },
+    {
+      "label": "Lazer",
+      "target": "lazer"
+    }
+  ],
+  "pinned": [
+    {
+      "id": "outlook",
+      "name": "Outlook",
+      "description": "E-mail e agenda",
+      "url": "https://www.outlook.com/",
+      "icon": "assets/icons/outlook.svg",
+      "color": "#4DA3FF",
+      "kind": "link"
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "description": "Vídeos",
+      "url": "https://www.youtube.com/",
+      "icon": "assets/icons/youtube.svg",
+      "color": "#FF4D4D",
+      "kind": "link"
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "description": "Rede profissional",
+      "url": "https://linkedin.com/in/ivanrosa",
+      "icon": "assets/icons/linkedin.svg",
+      "color": "#6AA9FF",
+      "kind": "link"
+    },
+    {
+      "id": "goto-courses",
+      "name": "Meus cursos",
+      "description": "Plataformas para estudar",
+      "url": "#cursos",
+      "icon": "",
+      "color": "#F4A6B8",
+      "kind": "section",
+      "eyebrow": "IR PARA"
+    },
+    {
+      "id": "goto-genai",
+      "name": "Minha GenAI",
+      "description": "Os assistentes de IA que eu uso",
+      "url": "#genai",
+      "icon": "",
+      "color": "#B49CF5",
+      "kind": "section",
+      "eyebrow": "IR PARA"
+    },
+    {
+      "id": "goto-leisure",
+      "name": "Meu lazer",
+      "description": "Séries, filmes e música",
+      "url": "#lazer",
+      "icon": "",
+      "color": "#5EEAD4",
+      "kind": "section",
+      "eyebrow": "IR PARA"
+    }
+  ],
+  "courses": [
+    {
+      "id": "aloud-ingles",
+      "name": "Aloud Inglês",
+      "description": "Onde pratico inglês e conversação",
+      "category": "Idiomas & Carreira",
+      "url": "https://app.aloud.com.br/",
+      "icon": "favicon:aloud.com.br",
+      "color": "#7556C8",
+      "priority": false
+    },
+    {
+      "id": "full-cycle",
+      "name": "Full Cycle",
+      "description": "Onde aprofundo arquitetura, microsserviços e IA",
+      "category": "Engenharia",
+      "url": "https://plataforma.fullcycle.com.br/courses",
+      "icon": "favicon:fullcycle.com.br",
+      "color": "#E85D3F",
+      "priority": false
+    },
+    {
+      "id": "algaworks",
+      "name": "AlgaWorks",
+      "description": "Onde estudo Java, Spring e microsserviços",
+      "category": "Backend & Java",
+      "url": "https://app.algaworks.com/",
+      "icon": "favicon:algaworks.com",
+      "color": "#4D9ACB",
+      "priority": false
+    },
+    {
+      "id": "desafios-labs-aws",
+      "name": "Desafios Labs 3.0",
+      "description": "Onde pratico desafios de cloud, DevOps e IA aplicada",
+      "category": "Cloud & DevOps",
+      "url": "https://consumer.hotmart.com/purchase",
+      "icon": "assets/icons/aws.svg",
+      "color": "#FF9900",
+      "priority": false
+    },
+    {
+      "id": "hashtag",
+      "name": "Hashtag",
+      "description": "Onde aprendo desenvolvimento, dados e automação",
+      "category": "IA & Dados",
+      "url": "https://portal.hashtagtreinamentos.com/",
+      "icon": "favicon:hashtagtreinamentos.com",
+      "color": "#28A8A8",
+      "priority": false
+    },
+    {
+      "id": "rocketseat",
+      "name": "Rocketseat",
+      "description": "Onde evoluo em frontend, backend, DevOps e IA",
+      "category": "Desenvolvimento",
+      "url": "https://app.rocketseat.com.br/catalog",
+      "icon": "favicon:rocketseat.com.br",
+      "color": "#8257E5",
+      "priority": false
+    },
+    {
+      "id": "formacao-aws",
+      "name": "Formação AWS 5.0",
+      "description": "Onde estudo AWS, cloud e IA aplicada",
+      "category": "Cloud & DevOps",
+      "url": "https://consumer.hotmart.com/purchase",
+      "icon": "assets/icons/aws.svg",
+      "color": "#FF9900",
+      "priority": false
+    },
+    {
+      "id": "devops-na-nuvem",
+      "name": "DevOps na Nuvem",
+      "description": "Onde estudo cloud, automação e operações",
+      "category": "Cloud & DevOps",
+      "url": "https://devops-na-nuvem.memberkit.com.br/",
+      "icon": "",
+      "color": "#4C91C7",
+      "priority": false
+    },
+    {
+      "id": "fluency",
+      "name": "Fluency Academy",
+      "description": "Onde aprendo e pratico idiomas",
+      "category": "Idiomas & Carreira",
+      "url": "https://academy.fluency.io/",
+      "icon": "favicon:academy.fluency.io",
+      "color": "#D65A8A",
+      "priority": false
+    },
+    {
+      "id": "carreira-tech",
+      "name": "Carreira Tech",
+      "description": "Conteúdo da Aretha Araújo que acompanho",
+      "category": "LinkedIn",
+      "url": "https://dashboard.kiwify.com/courses",
+      "icon": "",
+      "color": "#9B78C9",
+      "priority": false
+    },
+    {
+      "id": "dio-ai-job-hunter",
+      "name": "DIO AI Job Hunter",
+      "description": "Agente de IA que faz hunting alinhadas ao meu perfil",
+      "category": "Tecnologia",
+      "url": "https://web.dio.me/ai-job-hunter",
+      "icon": "favicon:dio.me",
+      "color": "#4D9ACB",
+      "priority": false
+    },
+    {
+      "id": "home-sales",
+      "name": "Home Sales",
+      "description": "Minha área de membros",
+      "category": "Marketing Digital",
+      "url": "https://pablomarcal.cademi.com.br/",
+      "icon": "",
+      "color": "#C18A3C",
+      "priority": false
+    },
+    {
+      "id": "dio-english",
+      "name": "DIO English 4 Tech",
+      "description": "Onde pratico inglês aplicado à tecnologia",
+      "category": "Idiomas & Carreira",
+      "url": "https://web.dio.me/english-4-tech",
+      "icon": "favicon:dio.me",
+      "color": "#4D9ACB",
+      "priority": false
+    },
+    {
+      "id": "b7web",
+      "name": "B7Web",
+      "description": "Onde pratico frontend, backend e full stack",
+      "category": "Desenvolvimento",
+      "url": "https://app.b7web.com.br/",
+      "icon": "favicon:b7web.com.br",
+      "color": "#E66A59",
+      "priority": false
+    },
+    {
+      "id": "dio-global",
+      "name": "DIO Global",
+      "description": "Onde faço bootcamps de várias áreas da tecnologia",
+      "category": "Tecnologia",
+      "url": "https://web.dio.me/global",
+      "icon": "favicon:dio.me",
+      "color": "#6847C7",
+      "priority": false
+    },
+    {
+      "id": "origamid",
+      "name": "Origamid",
+      "description": "Onde aprendo UI, UX e desenvolvimento web",
+      "category": "Desenvolvimento",
+      "url": "https://www.origamid.com/curso/",
+      "icon": "favicon:origamid.com",
+      "color": "#5475D1",
+      "priority": false
+    }
+  ],
+  "ai": [
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "description": "Assistente de IA",
+      "url": "https://chatgpt.com/",
+      "icon": "assets/icons/chatgpt.svg",
+      "color": "#10A37F"
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "description": "Assistente de IA",
+      "url": "https://claude.ai/",
+      "icon": "assets/icons/claude.svg",
+      "color": "#D97757"
+    },
+    {
+      "id": "gemini",
+      "name": "Gemini",
+      "description": "Assistente de IA",
+      "url": "https://gemini.google.com/",
+      "icon": "assets/icons/gemini.svg",
+      "color": "#4285F4"
+    }
+  ],
+  "leisure": [
+    {
+      "id": "youtube-leisure",
+      "name": "YouTube",
+      "description": "Vídeos",
+      "url": "https://www.youtube.com/",
+      "icon": "assets/icons/youtube.svg",
+      "color": "#FF0033"
+    },
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "description": "Séries e filmes",
+      "url": "https://www.netflix.com/browse",
+      "icon": "assets/icons/netflix.svg",
+      "color": "#E50914"
+    },
+    {
+      "id": "prime-video",
+      "name": "Prime Video",
+      "description": "Séries e filmes",
+      "url": "https://www.primevideo.com/",
+      "icon": "assets/icons/prime-video.svg",
+      "color": "#00A8E1"
+    },
+    {
+      "id": "disney-plus",
+      "name": "Disney+",
+      "description": "Filmes e séries",
+      "url": "https://www.disneyplus.com/pt-br/home",
+      "icon": "assets/icons/disney-plus.svg",
+      "color": "#113CCF"
+    },
+    {
+      "id": "sky-plus",
+      "name": "Sky+",
+      "description": "TV e canais",
+      "url": "https://www.skymais.com.br/home/sports",
+      "icon": "assets/icons/sky.svg",
+      "color": "#E34F87"
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "description": "Música e podcasts",
+      "url": "https://open.spotify.com/intl-pt",
+      "icon": "assets/icons/spotify.svg",
+      "color": "#1DB954"
+    }
+  ],
+  "categories": [
+    "Engenharia",
+    "Backend & Java",
+    "Desenvolvimento",
+    "Cloud & DevOps",
+    "IA & Dados",
+    "Tecnologia",
+    "Idiomas & Carreira",
+    "Marketing Digital",
+    "LinkedIn"
+  ]
+}

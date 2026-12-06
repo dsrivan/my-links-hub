@@ -3,502 +3,200 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#14161b" />
+    <meta name="color-scheme" content="dark light" />
     <meta
       name="description"
-      content="Um espaço único para acessar suas plataformas de aprendizagem."
+      content="Atalhos pessoais para trabalho, aprendizado, inteligência artificial e lazer."
     />
-    <title>Learning Hub — suas plataformas de estudo</title>
+    <title>Meu hub de links</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@500;600&family=Instrument+Serif:ital@0;1&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="assets/css/styles.css" />
-    <script>
-      (() => {
-        const saved = localStorage.getItem("learning-hub-theme");
-        document.documentElement.dataset.theme =
-          saved === "light" ? "light" : "dark";
-      })();
-    </script>
+    <script src="assets/js/app.js" defer></script>
   </head>
   <body>
-    <main class="shell">
-      <header class="topbar">
-        <div class="brand">
-          <div class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 32 32">
-              <path d="M5 8.5 16 3l11 5.5v15L16 29 5 23.5z" />
-              <path d="m5.5 8.8 10.5 5.4 10.5-5.4M16 14.2V28" />
-            </svg>
-          </div>
-          <div>
-            <p class="eyebrow">SEU ESPAÇO DE APRENDIZADO</p>
-            <h1>Learning <span>Hub</span></h1>
-          </div>
-        </div>
-        <nav class="social-links" aria-label="Redes profissionais">
-          <a
-            href="https://linkedin.com/in/ivanrosa"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="LinkedIn"
-            ><svg
-              class="social-logo linkedin-logo"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path
-                d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.44-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.26 2.37 4.26 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.44c.98 0 1.79-.77 1.79-1.72V1.92C24 .77 23.19 0 22.22 0Z"
-              /></svg
-            ><span>LinkedIn</span></a
-          >
-          <a
-            href="https://github.com/dsrivan"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="GitHub"
-            ><svg
-              class="social-logo github-logo"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path
-                d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.23-1.63-1.23-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.92.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.04-1.14 3.04-1.14.61 1.53.23 2.67.12 2.95.71.78 1.14 1.77 1.14 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.02.75 2.06V22c0 .29.2.63.77.52A11.1 11.1 0 0 0 12 .9Z"
-              /></svg
-            ><span>GitHub</span></a
-          >
-          <a
-            href="https://www.outlook.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Outlook"
-          >
-            <svg
-              class="social-logo outlook-logo"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path
-                d="M13.2 3.2h8.1c.4 0 .7.3.7.7v16.2c0 .4-.3.7-.7.7h-8.1v-2.1h6.7V5.3h-6.7V3.2Z"
-              />
-              <path
-                d="M2 6.1 10.3 4c.6-.2 1.2.3 1.2.9v14.2c0 .6-.6 1.1-1.2.9L2 17.9c-.5-.1-.8-.5-.8-1V7.1c0-.5.3-.9.8-1Zm5.1 3.1c-1.8 0-3 1.4-3 3.3s1.2 3.3 3 3.3 3-1.4 3-3.3-1.2-3.3-3-3.3Zm0 1.5c.8 0 1.3.7 1.3 1.8s-.5 1.8-1.3 1.8-1.3-.7-1.3-1.8.5-1.8 1.3-1.8Z"
-              />
-            </svg>
-            <span>Outlook</span>
-          </a>
-        </nav>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="topbar">
+      <a class="wordmark" href="#topo" aria-label="Meu hub de links — início"
+        ><span class="brand-mark" aria-hidden="true"
+          ><span class="brand-glyph"
+            ><span class="brand-h">h</span
+            ><span class="brand-dot"></span></span></span
+        ><span>meu hub<span class="wordmark-muted"> / links</span></span></a
+      >
+      <nav class="main-nav" aria-label="Navegação principal" id="mainNav"></nav>
+      <div class="top-actions">
+        <label class="searchbox" for="globalSearch">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-4-4"></path>
+          </svg>
+          <input
+            id="globalSearch"
+            type="search"
+            placeholder="Buscar em todos os links"
+            autocomplete="off"
+            aria-label="Buscar em todos os links"
+          />
+          <kbd>/</kbd>
+        </label>
         <button
           class="theme-toggle"
           id="themeToggle"
           type="button"
-          aria-label="Ativar tema escuro"
+          aria-label="Alternar para tema claro"
           title="Alternar tema"
         >
           <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="12" r="4" />
+            <circle cx="12" cy="12" r="4"></circle>
             <path
               d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"
-            /></svg
-          ><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+            ></path>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
             <path
-              d="M20.4 15.5A8.5 8.5 0 0 1 8.5 3.6 8.6 8.6 0 1 0 20.4 15.5Z"
-            />
+              d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.6 8.6 0 1 0 20.5 14.2Z"
+            ></path>
           </svg>
         </button>
-      </header>
+      </div>
+      <button
+        class="mobile-menu"
+        id="mobileMenu"
+        type="button"
+        aria-label="Abrir navegação"
+        aria-expanded="false"
+      >
+        <span></span><span></span>
+      </button>
+    </header>
 
-      <section class="intro" aria-label="Introdução">
-        <div>
-          <p class="intro-kicker">DESENVOLVIMENTO · CLOUD · IA</p>
-          <h2>Aprenda no seu <span>ritmo.</span></h2>
-          <p class="intro-copy">
-            Seu ponto de acesso às formações e ferramentas que impulsionam sua
-            evolução em tecnologia.
+    <main id="conteudo" class="shell">
+      <section class="hero" id="topo" aria-labelledby="heroTitle">
+        <div class="hero-copy">
+          <h1 id="heroTitle">Tudo que eu uso,<br /><em>num só lugar.</em></h1>
+          <p id="heroDescription">
+            Meus atalhos do dia a dia: o que abro para trabalhar, aprender,
+            explorar inteligência artificial e relaxar.
           </p>
+          <a class="hero-link" href="#fixados"
+            ><span aria-hidden="true">↙</span> Fixados</a
+          >
         </div>
-        <div class="intro-art" aria-hidden="true">
-          <span class="orbit orbit-one"></span
-          ><span class="orbit orbit-two"></span>
-          <div class="book book-back"></div>
-          <div class="book book-front"><i></i><i></i><i></i></div>
-          <span class="spark spark-one">✦</span
-          ><span class="spark spark-two">✳</span>
+        <img
+          class="hero-astronaut hero-astronaut-left"
+          src="assets/images/astronaut-moon.png"
+          alt=""
+          aria-hidden="true"
+        />
+        <img
+          class="hero-astronaut hero-astronaut-right"
+          src="assets/images/astronaut-detail.png"
+          alt=""
+          aria-hidden="true"
+        />
+      </section>
+
+      <p class="empty-state global-empty" id="globalEmpty" hidden>
+        Nenhum link encontrado. Tente outro termo de busca.
+      </p>
+
+      <section
+        class="section pinned-section"
+        id="fixados"
+        aria-labelledby="pinnedTitle"
+      >
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">ACESSO IMEDIATO</span>
+            <h2 id="pinnedTitle">Meus <em>fixados</em></h2>
+            <p class="section-description">
+              Os links que mais abro no dia a dia e os atalhos para as seções do
+              hub.
+            </p>
+          </div>
         </div>
+        <div class="pinned-grid" id="pinnedGrid"></div>
       </section>
 
       <section
-        class="intro-topics"
-        aria-label="Filtrar plataformas por assunto"
+        class="section courses-section"
+        id="cursos"
+        aria-labelledby="coursesTitle"
       >
-        <div class="topic-pills" id="introTopics"></div>
-      </section>
-
-      <section class="section-heading">
-        <div>
-          <p class="eyebrow">SUAS PLATAFORMAS</p>
-          <h2>Biblioteca de cursos</h2>
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker">APRENDIZADO CONTÍNUO</span>
+            <h2 id="coursesTitle">Minha biblioteca de <em>cursos</em></h2>
+            <p class="section-description">
+              Plataformas e formações que fazem parte da minha jornada.
+            </p>
+          </div>
         </div>
-        <span class="platform-count"><strong>14</strong> plataformas</span>
+        <div class="filter-row" aria-label="Filtrar cursos por categoria">
+          <div class="filter-list" id="categoryFilters"></div>
+          <div class="filter-result" id="filterResult" aria-live="polite"></div>
+        </div>
+        <div class="course-grid" id="courseGrid"></div>
+        <p class="empty-state" id="courseEmpty" hidden>
+          Nenhum curso encontrado com esse termo.
+        </p>
       </section>
 
-      <section class="bento-grid" aria-label="Plataformas de cursos">
-        <a
-          class="course-card card-fullcycle card-wide"
-          href="https://plataforma.fullcycle.com.br/courses"
-          data-topics='["Engenharia de software", "Arquitetura", "Backend", "Microsserviços", "DevOps", "Cloud & AWS", "Inteligência artificial", "Agentes de IA"]'
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <div class="card-content">
-            <span class="category">ENGENHARIA DE SOFTWARE</span>
-            <h3>Full Cycle</h3>
-            <p>Arquitetura, microsserviços e IA</p>
+      <section
+        class="section link-section ai-section"
+        id="genai"
+        aria-labelledby="aiTitle"
+      >
+        <div class="section-heading section-heading-inline">
+          <div>
+            <span class="section-kicker">FERRAMENTAS INTELIGENTES</span>
+            <h2 id="aiTitle">Minha <em>GenAI</em></h2>
+            <p class="section-description">
+              Assistentes que apoiam meu trabalho e minhas ideias.
+            </p>
           </div>
-          <div class="art art-architecture" aria-hidden="true">
-            <div class="stack-layer layer-a"></div>
-            <div class="stack-layer layer-b"></div>
-            <div class="stack-layer layer-c"></div>
-            <span class="stack-node"></span>
+          <span class="section-symbol ai-symbol" aria-hidden="true">✳</span>
+        </div>
+        <div class="compact-grid" id="aiGrid"></div>
+        <p class="empty-state" id="aiEmpty" hidden>
+          Nenhuma ferramenta encontrada.
+        </p>
+      </section>
+
+      <section
+        class="section link-section leisure-section"
+        id="lazer"
+        aria-labelledby="leisureTitle"
+      >
+        <div class="section-heading section-heading-inline">
+          <div>
+            <span class="section-kicker">FORA DO MODO TRABALHO</span>
+            <h2 id="leisureTitle">Meu <em>lazer</em></h2>
+            <p class="section-description">
+              Filmes, séries, vídeos e música para as horas livres.
+            </p>
           </div>
-          <span class="card-arrow" aria-hidden="true"
-            ><svg viewBox="0 0 24 24">
-              <path d="M14 4h6v6M20 4l-9 9" />
-              <path
-                d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"
-              /></svg
-          ></span>
-        </a>
-        <a
-          class="course-card card-algaworks"
-          href="https://app.algaworks.com/"
-          data-topics='["Engenharia de software", "Arquitetura", "Backend", "Java", "Microsserviços"]'
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <div class="card-content">
-            <span class="category">BACKEND & JAVA</span>
-            <h3>AlgaWorks</h3>
-            <p>Java, Spring e microsserviços</p>
-          </div>
-          <div class="art art-sprout" aria-hidden="true">
-            <span class="sprout-stem"></span><i class="leaf leaf-left"></i
-            ><i class="leaf leaf-right"></i><span class="sprout-base"></span>
-          </div>
-          <span class="card-arrow" aria-hidden="true"
-            ><svg viewBox="0 0 24 24">
-              <path d="M14 4h6v6M20 4l-9 9" />
-              <path
-                d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"
-              /></svg
-          ></span>
-        </a>
-        <a
-          class="course-card card-aloud"
-          href="https://app.aloud.com.br/"
-          data-topics='["Idiomas"]'
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <div class="card-content">
-            <span class="category">IDIOMAS</span>
-            <h3>Aloud</h3>
-            <p>Prática de idiomas e conversação</p>
-          </div>
-          <div class="art art-speech" aria-hidden="true">
-            <span class="bubble bubble-a">A</span
-            ><span class="bubble bubble-b">あ</span
-            ><span class="bubble bubble-c">文</span>
-          </div>
-          <span class="card-arrow" aria-hidden="true"
-            ><svg viewBox="0 0 24 24">
-              <path d="M14 4h6v6M20 4l-9 9" />
-              <path
-                d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"
-              /></svg
-          ></span>
-        </a>
-        <a
-          class="course-card card-aws"
-          href="https://consumer.hotmart.com/purchase"
-          data-topics='["Arquitetura", "Backend", "DevOps", "Cloud & AWS", "Inteligência artificial", "Agentes de IA"]'
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <div class="card-content">
-            <span class="category">CLOUD & INTELIGÊNCIA ARTIFICIAL</span>
-            <h3>Formação AWS</h3>
-            <p>AWS, cloud e IA aplicada</p>
-          </div>
-          <div class="art art-cloud" aria-hidden="true">
-            <span class="cloud-shape"></span><span class="cloud-node n1"></span
-            ><span class="cloud-node n2"></span
-            ><span class="cloud-node n3"></span>
-          </div>
-          <span class="card-arrow" aria-hidden="true"
-            ><svg viewBox="0 0 24 24">
-              <path d="M14 4h6v6M20 4l-9 9" />
-              <path
-                d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"
-              /></svg
-          ></span>
-        </a>
-        <a
-          class="course-card card-hashtag"
-          href="https://portal.hashtagtreinamentos.com/"
-          data-topics='["Engenharia de software", "Backend", "Frontend", "Full stack", "DevOps", "Cloud & AWS", "Inteligência artificial", "Agentes de IA", "Dados & BI", "Inglês", "Carreira tech"]'
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <div class="card-content">
-            <span class="category">PROGRAMAÇÃO, DADOS & IA</span>
-            <h3>Hashtag</h3>
-            <p>Desenvolvimento, dados e automação</p>
-          </div>
-          <div class="art art-hash" aria-hidden="true">
-            <span>#</span><i></i><b></b>
-          </div>
-          <span class="card-arrow" aria-hidden="true"
-            ><svg viewBox="0 0 24 24">
-              <path d="M14 4h6v6M20 4l-9 9" />
-              <path
-                d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"
-              /></svg
-          ></span>
-        </a>
-        <a
-          class="course-card card-fluency"
-          href="https://academy.fluency.io/"
-          data-topics='["Idiomas", "Inglês"]'
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <div class="card-content">
-            <span class="category">IDIOMAS</span>
-            <h3>Fluency Academy</h3>
-            <p>Aprendizado e prática de idiomas</p>
-          </div>
-          <div class="art art-globe" aria-hidden="true">
-            <span class="globe-ring"></span><span class="globe-meridian"></span
-            ><span class="globe-dot">A</span>
-          </div>
-          <span class="card-arrow" aria-hidden="true"
-            ><svg viewBox="0 0 24 24">
-              <path d="M14 4h6v6M20 4l-9 9" />
-              <path
-                d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"
-              /></svg
-          ></span>
-        </a>
-        <a
-          class="course-card card-rocketseat card-featured"
-          href="https://app.rocketseat.com.br/catalog"
-          data-topics='["Engenharia de software", "Backend", "Frontend", "Full stack", "DevOps", "Cloud & AWS", "Inteligência artificial", "Agentes de IA", "Carreira tech"]'
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <div class="card-content">
-            <span class="category">DESENVOLVIMENTO & CLOUD</span>
-            <h3>Rocketseat</h3>
-            <p>Frontend, backend, DevOps e IA</p>
-            <span class="open-link">Acessar plataforma <b>↗</b></span>
-          </div>
-          <div class="art art-code" aria-hidden="true">
-            <span class="code-window"
-              ><i></i><i></i><i></i><b>&lt;/&gt;</b></span
-            ><span class="code-orbit"></span>
-          </div>
-          <span class="card-arrow" aria-hidden="true"
-            ><svg viewBox="0 0 24 24">
-              <path d="M14 4h6v6M20 4l-9 9" />
-              <path
-                d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"
-              /></svg
-          ></span>
-        </a>
-        <a
-          class="course-card card-devops"
-          href="https://devops-na-nuvem.memberkit.com.br/"
-          data-topics='["Arquitetura", "DevOps", "Cloud & AWS"]'
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <div class="card-content">
-            <span class="category">DEVOPS & INFRAESTRUTURA</span>
-            <h3>DevOps na Nuvem</h3>
-            <p>Cloud, automação e operações</p>
-          </div>
-          <div class="art art-terminal" aria-hidden="true">
-            <div class="terminal-window">
-              <div class="terminal-bar"><i></i><i></i><i></i></div>
-              <b>$_</b><span></span><span></span>
-            </div>
-          </div>
-          <span class="card-arrow" aria-hidden="true"
-            ><svg viewBox="0 0 24 24">
-              <path d="M14 4h6v6M20 4l-9 9" />
-              <path
-                d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"
-              /></svg
-          ></span>
-        </a>
-        <a
-          class="course-card card-origamid"
-          href="https://www.origamid.com/curso/"
-          data-topics='["Frontend", "Full stack", "Design UI/UX"]'
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <div class="card-content">
-            <span class="category">DESIGN & FRONTEND</span>
-            <h3>Origamid</h3>
-            <p>UI, UX e desenvolvimento web</p>
-          </div>
-          <div class="art art-design" aria-hidden="true">
-            <div class="design-frame"></div>
-            <span class="design-dot"></span><span class="design-line"></span>
-          </div>
-          <span class="card-arrow" aria-hidden="true"
-            ><svg viewBox="0 0 24 24">
-              <path d="M14 4h6v6M20 4l-9 9" />
-              <path
-                d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"
-              /></svg
-          ></span>
-        </a>
-        <a
-          class="course-card card-b7web"
-          href="https://app.b7web.com.br/"
-          data-topics='["Backend", "Frontend", "Full stack"]'
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <div class="card-content">
-            <span class="category">DESENVOLVIMENTO WEB</span>
-            <h3>B7Web</h3>
-            <p>Frontend, backend e full stack</p>
-          </div>
-          <div class="art art-browser" aria-hidden="true">
-            <div class="browser-window">
-              <span></span><span></span><span></span><b>&lt;/&gt;</b>
-            </div>
-          </div>
-          <span class="card-arrow" aria-hidden="true"
-            ><svg viewBox="0 0 24 24">
-              <path d="M14 4h6v6M20 4l-9 9" />
-              <path
-                d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"
-              /></svg
-          ></span>
-        </a>
-        <a
-          class="course-card card-dio"
-          href="https://web.dio.me/global"
-          data-topics='["Engenharia de software", "Backend", "Frontend", "Full stack", "DevOps", "Cloud & AWS", "Inteligência artificial", "Dados & BI", "Carreira tech"]'
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <div class="card-content">
-            <span class="category">TECNOLOGIA & CARREIRA</span>
-            <h3>DIO Global</h3>
-            <p>Bootcamps, cloud, dados e IA</p>
-          </div>
-          <div class="art art-cubes" aria-hidden="true">
-            <span class="cube cube-one"></span
-            ><span class="cube cube-two"></span
-            ><span class="cube cube-three"></span>
-          </div>
-          <span class="card-arrow" aria-hidden="true"
-            ><svg viewBox="0 0 24 24">
-              <path d="M14 4h6v6M20 4l-9 9" />
-              <path
-                d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"
-              /></svg
-          ></span>
-        </a>
-        <a
-          class="course-card card-english"
-          href="https://web.dio.me/english-4-tech"
-          data-topics='["Inglês", "Carreira tech"]'
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <div class="card-content">
-            <span class="category">INGLÊS</span>
-            <h3>DIO English 4 Tech</h3>
-            <p>Inglês aplicado à tecnologia</p>
-          </div>
-          <div class="art art-letters" aria-hidden="true">
-            <span>A</span><b>B</b><i>C</i>
-          </div>
-          <span class="card-arrow" aria-hidden="true"
-            ><svg viewBox="0 0 24 24">
-              <path d="M14 4h6v6M20 4l-9 9" />
-              <path
-                d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"
-              /></svg
-          ></span>
-        </a>
-        <a
-          class="course-card card-cademi"
-          href="https://pablomarcal.cademi.com.br/"
-          data-topics='["Formações"]'
-          target="_blank"
-          rel="noopener noreferrer"
-          data-review="true"
-        >
-          <div class="card-content">
-            <span class="category">OUTRAS FORMAÇÕES</span>
-            <h3>Academia Pablo Marçal</h3>
-            <p>Área de membros</p>
-            <span class="review-label">Link para revisar</span>
-          </div>
-          <div class="art art-path" aria-hidden="true">
-            <span></span><i></i><b></b>
-          </div>
-          <span class="card-arrow" aria-hidden="true"
-            ><svg viewBox="0 0 24 24">
-              <path d="M14 4h6v6M20 4l-9 9" />
-              <path
-                d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"
-              /></svg
-          ></span>
-        </a>
-        <a
-          class="course-card card-kiwify"
-          href="https://dashboard.kiwify.com/courses"
-          data-topics='["Carreira tech", "Formações"]'
-          target="_blank"
-          rel="noopener noreferrer"
-          data-review="true"
-        >
-          <div class="card-content">
-            <span class="category">OUTRAS FORMAÇÕES</span>
-            <h3>Carreira Tech</h3>
-            <p>Aretha Araújo</p>
-            <span class="review-label">Link para revisar</span>
-          </div>
-          <div class="art art-play" aria-hidden="true">
-            <span class="play-triangle"></span><i></i><b></b>
-          </div>
-          <span class="card-arrow" aria-hidden="true"
-            ><svg viewBox="0 0 24 24">
-              <path d="M14 4h6v6M20 4l-9 9" />
-              <path
-                d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"
-              /></svg
-          ></span>
-        </a>
+          <span class="section-symbol leisure-symbol" aria-hidden="true"
+            >◒</span
+          >
+        </div>
+        <div class="compact-grid leisure-grid" id="leisureGrid"></div>
+        <p class="empty-state" id="leisureEmpty" hidden>
+          Nenhum link de lazer encontrado.
+        </p>
       </section>
 
       <footer class="footer">
-        <span>Feito para manter o aprendizado em movimento.</span>
-        <span class="footer-brand">LEARNING HUB <b>·</b> V1.0</span>
+        <span id="footerText"
+          >Feito para manter o meu aprendizado em movimento. v2.0.0</span
+        ><a href="#topo">Voltar ao topo ↑</a>
       </footer>
     </main>
-    <script src="assets/js/app.js"></script>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
   </body>
 </html>
