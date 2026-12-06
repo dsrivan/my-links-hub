@@ -318,6 +318,22 @@
       "url": "https://open.spotify.com/intl-pt",
       "icon": "assets/icons/spotify.svg",
       "color": "#1DB954"
+    },
+    {
+      "id": "nba",
+      "name": "NBA",
+      "description": "Basquete",
+      "url": "https://www.nba.com/",
+      "icon": "assets/icons/nba.svg",
+      "color": "#1D428A"
+    },
+    {
+      "id": "youtube-music",
+      "name": "YouTube Music",
+      "description": "Música",
+      "url": "https://music.youtube.com/",
+      "icon": "assets/icons/youtube-music.svg",
+      "color": "#FF0000"
     }
   ],
   "categories": [
