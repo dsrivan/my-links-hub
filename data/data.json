@@ -138,7 +138,7 @@
       "name": "Rocketseat",
       "description": "Onde evoluo em frontend, backend, DevOps e IA",
       "category": "Desenvolvimento",
-      "url": "https://app.rocketseat.com.br/catalog",
+      "url": "https://app.rocketseat.com.br/catalogo/contexto/tipo/specialization",
       "icon": "favicon:rocketseat.com.br",
       "color": "#8257E5",
       "priority": false
@@ -174,11 +174,11 @@
       "priority": false
     },
     {
-      "id": "carreira-tech",
-      "name": "Carreira Tech",
+      "id": "career-ops",
+      "name": "CareerOps",
       "description": "Onde aprendo estratégias de carreira e posicionamento",
       "category": "LinkedIn",
-      "url": "https://dashboard.kiwify.com/courses",
+      "url": "https://dashboard.kiwify.com/course/premium/41af50fb-27b2-41f6-8479-772ff4982e40",
       "icon": "",
       "color": "#9B78C9",
       "priority": false
